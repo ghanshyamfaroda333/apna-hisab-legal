@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Account Deletion — Apna Hisab (अपना हिसाब)</title>
+  <style>
+    :root {
+      --purple-dark: #4c1d95;
+      --purple: #6d28d9;
+      --purple-soft: #f3eeff;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --ink: #1e222e;
+      --muted: #646b7d;
+      --border: #e4e6f0;
+      --green-bg: #ecfdf3;
+      --green-ink: #1e7e48;
+      --amber-bg: #fffbeb;
+      --amber-ink: #b45309;
+      --red-bg: #fef2f2;
+      --red-ink: #c62828;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Devanagari", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(180deg, var(--purple-dark), var(--purple));
+      color: #fff;
+      padding: 28px 16px;
+      text-align: center;
+    }
+    header h1 { margin: 0 0 6px; font-size: 1.7rem; }
+    header p { margin: 0; opacity: 0.92; font-size: 0.95rem; }
+    main { max-width: 860px; margin: 20px auto 40px; padding: 0 16px; }
+    .meta-card, .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      margin-bottom: 14px;
+    }
+    .meta-card { background: var(--purple-soft); border-color: rgba(109, 40, 217, 0.25); }
+    .card.positive { background: var(--green-bg); border-color: rgba(30, 126, 72, 0.35); }
+    .card.warning { background: var(--amber-bg); border-color: rgba(180, 83, 9, 0.35); }
+    .card.danger { background: var(--red-bg); border-color: rgba(198, 40, 40, 0.35); }
+    .card h2 { margin: 0 0 8px; font-size: 1.08rem; color: var(--purple-dark); }
+    .card.positive h2 { color: var(--green-ink); }
+    .card.warning h2 { color: var(--amber-ink); }
+    .card.danger h2 { color: var(--red-ink); }
+    .card p { margin: 0 0 8px; }
+    .card ul, .card ol { margin: 6px 0 0; padding-left: 20px; }
+    .card li { margin-bottom: 6px; }
+    .lang-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .lang-bar button {
+      border: 1px solid var(--purple);
+      background: #fff;
+      color: var(--purple);
+      border-radius: 999px;
+      padding: 7px 16px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .lang-bar button.active {
+      background: var(--purple);
+      color: #fff;
+    }
+    .section-divider {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--purple-dark);
+      margin: 26px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--border);
+    }
+    .nav-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-top: 10px;
+      font-size: 0.92rem;
+    }
+    .nav-links a, a { color: var(--purple); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .placeholder {
+      background: #f1f2f7;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+      word-break: break-all;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 12px 16px 32px;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Account Deletion / अकाउंट हटाने की जानकारी</h1>
+    <p>Apna Hisab (अपना हिसाब) • Developer: Apna Hisab</p>
+  </header>
+
+  <main>
+    <div class="meta-card">
+      <strong>App Name:</strong> Apna Hisab (अपना हिसाब)<br />
+      <strong>Developer:</strong> Apna Hisab<br />
+      <strong>Android Package ID:</strong> <code>com.aistudio.apnahisab.kxmrpz</code><br />
+      <strong>Effective Date:</strong> 28 December 2026<br />
+      <strong>Support Email:</strong> <a href="mailto:ghanshyamfaroda333@gmail.com">ghanshyamfaroda333@gmail.com</a>
+      <div class="placeholder" style="margin-top:10px;">
+        Website: [WEBSITE_URL_NOT_YET_AVAILABLE]<br />
+        Public Account Deletion URL: [ACCOUNT_DELETION_URL_NOT_YET_AVAILABLE]
+      </div>
+      <div class="nav-links">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+        <a href="delete-account.html">Account Deletion</a>
+      </div>
+    </div>
+
+    <div class="lang-bar" role="group" aria-label="Language selector">
+      <button type="button" class="active" onclick="setLang('both', this)">Both (EN + हिंदी)</button>
+      <button type="button" onclick="setLang('en', this)">English</button>
+      <button type="button" onclick="setLang('hi', this)">हिंदी</button>
+    </div>
+
+    <!-- ENGLISH SECTION -->
+    <section id="lang-en">
+      <div class="section-divider">English — Account &amp; Data Deletion Policy</div>
+
+      <div class="card">
+        <h2>How to Delete Your Account (In-App Steps)</h2>
+        <ol>
+          <li>Open <strong>Apna Hisab</strong> and sign in with the Google (Gmail) account you want to delete. Ensure you have an active internet connection.</li>
+          <li>Go to <strong>Settings &rarr; Backup / Delete Account</strong> (<code>बैकअप / खाता हटाएँ</code>).</li>
+          <li>Tap <strong>Delete Account Permanently</strong> (<code>अकाउंट हमेशा के लिए हटाएँ</code>).</li>
+          <li>Type <code>हटाएं</code> or <code>DELETE</code> in the confirmation dialog and confirm.</li>
+          <li><strong>Recent Sign-In Security Check:</strong> If your last Google sign-in was more than 5 minutes ago, the app will ask you to sign out and sign in again before performing deletion.</li>
+        </ol>
+      </div>
+
+      <div class="card positive">
+        <h2>What Data IS Permanently Deleted</h2>
+        <ul>
+          <li><strong>Cloud Firestore Data:</strong> All documents stored under <code>users/{uid}/records</code>, <code>users/{uid}/meta</code>, and <code>users/{uid}/profile</code> for your UID.</li>
+          <li><strong>Firebase Authentication Account:</strong> Your Apna Hisab Firebase Auth user record is deleted.</li>
+          <li><strong>On-Device Per-UID Database:</strong> The isolated Room SQLite database for your UID (<code>apna_hisab_user_&lt;sanitized_uid&gt;_&lt;hash&gt;</code>) on that device.</li>
+          <li><strong>Local Sync &amp; Cleanup Artifacts:</strong> UID-scoped SharedPreferences sync flags, dismissed prompt flags, cached PDF reports (<code>cache/reports/</code>), any legacy safety backup migrated by that UID, and Google Credential Manager sign-in state.</li>
+        </ul>
+      </div>
+
+      <div class="card warning">
+        <h2>What Data Is NOT Automatically Deleted</h2>
+        <ul>
+          <li>Your <strong>Google / Gmail account</strong> itself is NOT deleted — only your Apna Hisab app account and data are removed.</li>
+          <li>Offline <strong>JSON backup files</strong> previously exported by you to phone storage, Google Drive, USB drives, WhatsApp, or email.</li>
+          <li><strong>PDF reports</strong> previously generated and shared or saved outside the app.</li>
+          <li><strong>Firestore Persistent Offline Cache:</strong> Although server-side Firestore records and your per-UID Room database are deleted, Firestore persistent offline caching is enabled in the app, so cached data may remain locally on the device after account deletion.</li>
+          <li>Any separate local <strong>Demo Mode</strong> database or pre-login <strong>legacy database</strong> not migrated by that UID is not removed automatically by this flow.</li>
+          <li><strong>Android Auto Backup Exclusion:</strong> Local accounting databases, SharedPreferences, and internal backup folders (<code>legacy_backups</code>, <code>backups</code>) are excluded from Android Auto Backup and unencrypted device transfer.</li>
+          <li>Temporary security/operational server logs retained briefly by Google/Firebase infrastructure under Google's policies.</li>
+        </ul>
+      </div>
+
+      <div class="card danger">
+        <h2>Cannot Access the App? Request Deletion by Email</h2>
+        <p>In-app deletion executes immediately while online and <strong>cannot be undone</strong>. Export any needed PDF or JSON backup first.</p>
+        <p>If you cannot sign in to the app to delete your account, send an email from your registered Gmail address to <a href="mailto:ghanshyamfaroda333@gmail.com">ghanshyamfaroda333@gmail.com</a> with subject <strong>"Account Deletion Request — Apna Hisab"</strong> for deletion assistance (no fixed response timeline is promised).</p>
+      </div>
+    </section>
+
+    <!-- HINDI SECTION -->
+    <section id="lang-hi">
+      <div class="section-divider">हिंदी — अकाउंट और डेटा हटाने की जानकारी</div>
+
+      <div class="card">
+        <h2>अकाउंट कैसे हटाएँ (In-App तरीका)</h2>
+        <ol>
+          <li><strong>अपना हिसाब</strong> ऐप खोलें, वही Google (Gmail) अकाउंट लॉगिन रखें जिसे आप हटाना चाहते हैं और इंटरनेट चालू रखें।</li>
+          <li><strong>सेटिंग्स &rarr; बैकअप / खाता हटाएँ</strong> खोलें।</li>
+          <li>नीचे <strong>'अकाउंट हमेशा के लिए हटाएँ'</strong> बटन चुनें।</li>
+          <li>पुष्टि बॉक्स में <code>हटाएं</code> या <code>DELETE</code> टाइप करके पुष्टि करें।</li>
+          <li><strong>सुरक्षा नियम:</strong> यदि आपका पिछला Google लॉगिन 5 मिनट से पुराना है, तो ऐप पहले लॉगआउट करके दोबारा Google से लॉगिन करने को कहेगा।</li>
+        </ol>
+      </div>
+
+      <div class="card positive">
+        <h2>कौन-सा डेटा हमेशा के लिए हटता है</h2>
+        <ul>
+          <li><strong>Cloud Firestore डेटा:</strong> आपके UID के अंतर्गत <code>users/{uid}/records</code>, <code>users/{uid}/meta</code> और <code>users/{uid}/profile</code> का सभी क्लाउड डेटा।</li>
+          <li><strong>Firebase Authentication लिंक:</strong> 'अपना हिसाब' ऐप से जुड़ा आपका Firebase Auth अकाउंट।</li>
+          <li><strong>फ़ोन का पर-UID डेटाबेस:</strong> उस Google अकाउंट का लोकल Room SQLite डेटाबेस (<code>apna_hisab_user_&lt;sanitized_uid&gt;_&lt;hash&gt;</code>)।</li>
+          <li><strong>लोकल सिंक और संबंधित कैश:</strong> उस UID से जुड़े SharedPreferences सिंक/डिसमिस फ्लैग, अस्थायी PDF कैश (<code>cache/reports/</code>), उस UID द्वारा माइग्रेट की गई legacy सेफ्टी कॉपी और Google Credential Manager लॉगिन स्थिति।</li>
+        </ul>
+      </div>
+
+      <div class="card warning">
+        <h2>कौन-सा डेटा अपने-आप नहीं हटता</h2>
+        <ul>
+          <li>आपका असली <strong>Google / Gmail अकाउंट</strong> खुद डिलीट नहीं होता — केवल 'अपना हिसाब' ऐप का खाता और उसका डेटा हटता है।</li>
+          <li>आपके द्वारा पहले से एक्सपोर्ट की गई <strong>ऑफ़लाइन JSON बैकअप फ़ाइलें</strong> (फ़ोन स्टोरेज, Google Drive, पेनड्राइव, WhatsApp या ईमेल)।</li>
+          <li>आपके द्वारा पहले से शेयर की गई या बाहर सेव की गई <strong>PDF रिपोर्ट</strong>।</li>
+          <li><strong>Firestore का ऑफ़लाइन कैश (Persistent Cache):</strong> सर्वर पर आपके रिकॉर्ड और पर-UID Room डेटाबेस हट जाते हैं, लेकिन ऐप में Firestore का स्थायी ऑफ़लाइन कैश चालू होने के कारण कुछ कैश डेटा कुछ समय तक फ़ोन पर लोकली बचा रह सकता है।</li>
+          <li>यदि फ़ोन पर अलग <strong>डेमो मोड</strong> डेटा या इस UID द्वारा माइग्रेट न किया गया पुराना (<strong>legacy</strong>) लोकल डेटाबेस मौजूद हो, तो वह इस प्रक्रिया से अपने-आप नहीं हटता।</li>
+          <li><strong>Android Auto Backup सुरक्षा:</strong> लोकल डेटाबेस, SharedPreferences और आंतरिक बैकअप फ़ोल्डर (<code>legacy_backups</code>, <code>backups</code>) Android Auto Backup व अनएन्क्रिप्टेड डिवाइस ट्रांसफर से बाहर रखे गए हैं।</li>
+          <li>Google/Firebase के सामान्य अस्थायी सुरक्षा/सर्वर लॉग जो उनकी अपनी नीति के अनुसार कुछ समय के लिए रह सकते हैं।</li>
+        </ul>
+      </div>
+
+      <div class="card danger">
+        <h2>ऐप तक पहुँच नहीं है? ईमेल से अनुरोध करें</h2>
+        <p>इंटरनेट चालू होने पर इन-ऐप अकाउंट डिलीशन तुरंत प्रक्रिया पूरी करता है और इसे <strong>वापस नहीं लाया जा सकता</strong>। कृपया पहले ज़रूरी PDF या JSON बैकअप सुरक्षित कर लें।</p>
+        <p>यदि आप ऐप से अकाउंट नहीं हटा पा रहे हैं, तो सहायता के लिए अपने रजिस्टर्ड Gmail से <a href="mailto:ghanshyamfaroda333@gmail.com">ghanshyamfaroda333@gmail.com</a> पर विषय <strong>"Account Deletion Request — Apna Hisab"</strong> लिखकर ईमेल भेजें (कोई निश्चित समय-सीमा का वादा नहीं किया जाता)।</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Apna Hisab • Effective Date: 28 December 2026
+  </footer>
+
+  <script>
+    function setLang(mode, btn) {
+      document.querySelectorAll('.lang-bar button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById('lang-en').classList.toggle('hidden', mode === 'hi');
+      document.getElementById('lang-hi').classList.toggle('hidden', mode === 'en');
+    }
+  </script>
+</body>
+</html>
